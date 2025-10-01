@@ -1,0 +1,4 @@
+Notes on information theory and collaboration.
+Kolmogorov complexity connects compressibility with knowledge.
+Shapley values allocate contribution fairly across coalition orders.
+Humans may contribute priors, goals, and high-level structure.

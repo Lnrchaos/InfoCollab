@@ -1,0 +1,3 @@
+Language models predict tokens given context using statistical structure.
+N-gram models approximate next-token probability from local context.
+Mixture models combine experts; log loss approximates code length in bits.

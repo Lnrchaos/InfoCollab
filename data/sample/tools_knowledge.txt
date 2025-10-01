@@ -1,0 +1,2 @@
+Tools like web search or code interpreters add external verifiable information.
+They can resolve facts and compute results precisely.

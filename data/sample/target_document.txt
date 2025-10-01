@@ -1,0 +1,4 @@
+We measure contribution by comparing code length under different oracles.
+When a token compresses better for the human oracle, we attribute it to the human.
+Mixtures reveal synergy: when both human and AI together compress beyond either alone.
+Tools add factual anchors that reduce uncertainty for specific terms.
